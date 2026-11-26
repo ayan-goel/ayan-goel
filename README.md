@@ -6,7 +6,7 @@ CS student at **Georgia Tech** passionate about **backend engineering**, **AI**,
 
 * **MTS Intern @ [Armadin](https://www.armadin.com/)** – Developing AI agent systems and infrastructure for cybsersecurity.
 * **QD Intern @ [Dime Line Trading](https://www.dltrading.io/)** – Working on model development and low-latency C++ systems.
-* **SWE Intern @ [Millennium](https://www.mlp.com/)** – Core Technology Division, developing MCPs and internal agentic tools.
+* **SWE Intern @ [Millennium](https://www.mlp.com/)** – Core Technology Division, developed MCPs and internal agentic tools.
 * **SWE Intern @ [FanDuel](https://www.fanduel.com/)** – Built full-stack features for the Sportsbook platform used by millions.
 
 ## 📬 Contact Me
